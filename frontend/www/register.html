@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="mobile-container auth-screen">
+
+<div class="logo">
+<img src="images/mascot.jpg">
+</div>
+
+<div class="card auth-card">
+
+<h2>Create Account</h2>
+
+<form id="registerForm">
+
+<div class="role-container">
+
+<button type="button" class="role-btn"
+onclick="selectRole('owner', this)">
+🐾 Owner
+</button>
+
+<button type="button" class="role-btn alt"
+onclick="selectRole('vet', this)">
+🧑‍⚕️ Vet
+</button>
+
+</div>
+
+<input type="hidden" id="role">
+
+<input type="text" id="name"
+class="input-field"
+placeholder="Name">
+
+<input type="email" id="email"
+class="input-field"
+placeholder="Email">
+
+<input type="password" id="password"
+class="input-field"
+placeholder="Password">
+
+<input
+type="password"
+id="confirmPassword"
+class="input-field"
+placeholder="🔐 Confirm Password"
+required
+>
+<button class="login-btn">Register</button>
+
+</form>
+
+</div>
+
+</div>
+<script src="js/config.js"></script>
+<script src="js/register.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Vaccinations</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+<div class="mobile-container ">
+
+<!-- Back Button -->
+
+<button class="back-btn" onclick="goBack()">
+←
+</button>
+
+<div class="brand">
+🐾 PawCare
+</div>
+
+<div class="top-circle"></div>
+
+<!-- Page Content -->
+
+<div class="page-shell">
+
+<h2 class="page-title" style="text-align:center;">
+💉 Vaccinations
+</h2>
+
+<p class="subtext" style="text-align:center;">
+Track vaccine history and upcoming doses
+</p>
+
+<div class="page-card">
+
+<!-- SELECT PET -->
+
+<div class="section-card">
+
+<div class="section-row">
+
+<div class="section-title">
+Select Pet
+</div>
+
+<span class="mini-link">
+Required
+</span>
+
+</div>
+
+<div class="selected-pet-display" id="selectedPetBox">
+No pet selected
+</div>
+
+<button 
+class="login-btn"
+onclick="loadVaccinations()">
+Load Vaccinations
+</button>
+
+</div>
+
+
+<!-- ADD VACCINATION -->
+
+<div class="section-card">
+
+<div class="section-title" style="margin-bottom:14px;">
+Add Vaccination
+</div>
+
+<input 
+type="text"
+id="vaccine_name"
+placeholder="💉 Vaccine Name"
+class="input-field"
+>
+
+<input 
+type="date"
+id="last_given"
+class="input-field"
+>
+
+<input 
+type="date"
+id="next_due"
+class="input-field"
+>
+
+<button 
+class="login-btn"
+onclick="addVaccination()"
+>
+Add Vaccination
+</button>
+
+</div>
+
+
+<!-- VACCINATION LIST -->
+
+<div class="section-card">
+
+<div class="section-row">
+
+<div class="section-title">
+Vaccination Records
+</div>
+
+<span class="mini-link">
+History
+</span>
+
+</div>
+
+<div id="vaccination-list">
+
+<div class="appointment-card">
+
+<div class="meta">
+Load a pet’s vaccinations to see records here.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Mascot -->
+
+<div class="mascot-peek">
+
+<img src="images/mascot.jpg" onclick="openChatbot()">
+
+</div>
+
+</div>
+
+</div>
+<script src="js/config.js"></script>
+<script src="js/vaccination.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Medical Records</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+<div class="mobile-container">
+
+<!-- Back Button -->
+
+<button class="back-btn" onclick="goBack()">
+←
+</button>
+
+<h2 class="title">
+🏥 Medical Records
+</h2>
+
+<div class="top-circle"></div>
+
+<div class="card">
+
+<!-- ADD RECORD SECTION -->
+
+<h3>Add Medical Record</h3>
+
+
+<input
+type="date"
+id="visit_date"
+class="input-field"
+>
+
+<input
+type="text"
+id="symptoms"
+placeholder="Symptoms"
+class="input-field"
+>
+
+<input
+type="text"
+id="diagnosis"
+placeholder="Diagnosis"
+class="input-field"
+>
+
+<input
+type="text"
+id="treatment"
+placeholder="Treatment"
+class="input-field"
+>
+
+<input
+type="text"
+id="vet_name"
+placeholder="Vet Name"
+class="input-field"
+>
+
+<button
+class="login-btn"
+onclick="addMedical()"
+>
+Add Record
+</button>
+
+<hr>
+
+<!-- VIEW RECORDS -->
+
+<h3>Medical History</h3>
+
+<button
+class="login-btn"
+onclick="loadMedical()"
+>
+Load Records
+</button>
+
+<div id="medical-list">
+
+<!-- Records will appear here -->
+
+</div>
+
+</div>
+
+</div>
+<script src="js/config.js"></script>
+<script src="js/medical.js"></script>
+
+</body>
+</html>

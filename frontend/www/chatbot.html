@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>PawCare AI Assistant</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+<div class="mobile-container">
+
+<button class="back-btn" onclick="goBack()">
+←
+</button>
+
+<div class="chat-shell">
+
+<div class="chat-page">
+
+<h2 class="page-title" style="text-align:center;">
+🐾 PawCare Assistant
+</h2>
+
+<p class="subtext" style="text-align:center;">
+Ask about symptoms, food safety, or recovery diet
+</p>
+
+<div class="chat-welcome">
+
+<div class="chat-bubble">
+<strong>Hi! I’m your PawCare helper 🐾</strong><br>
+Tell me your pet’s symptoms or ask a food question.
+</div>
+
+<div class="chat-mascot">
+<img src="images/mascot.jpg" alt="Mascot">
+</div>
+
+</div>
+
+<select id="animalType" class="input-field">
+<option value="dog">Dog</option>
+<option value="cat">Cat</option>
+<option value="cow">Cow</option>
+<option value="horse">Horse</option>
+<option value="rabbit">Rabbit</option>
+<option value="sheep">Sheep</option>
+<option value="goat">Goat</option>
+<option value="pig">Pig</option>
+<option value="bird">Bird</option>
+</select>
+
+<div class="quick-grid">
+
+
+
+<div id="chatBox" class="chat-feed" style="margin-top: 10px;">
+
+<div class="bot-message">
+Example: <br>
+fever, vomiting <br>
+can i give milk <br>
+diet for fever
+</div>
+
+</div>
+
+<div class="chat-input-bar">
+
+<input
+type="text"
+id="userInput"
+placeholder="Type your message..."
+>
+
+<button class="send-btn" onclick="sendSymptoms()">
+➤
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<script src="js/config.js"></script>
+<script src="js/chatbot.js"></script>
+
+</body>
+</html>

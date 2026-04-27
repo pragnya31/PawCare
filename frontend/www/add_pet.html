@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Add Pet</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+<div class="mobile-container">
+    <button class="back-btn" onclick="goBack()">←</button>
+
+<div class="top-circle"></div>
+
+<div class="card">
+
+<h2>Add Pet</h2>
+
+<form id="addPetForm">
+
+<!-- PET NAME -->
+
+<input
+type="text"
+id="name"
+placeholder="Pet Name"
+class="input-field"
+required
+>
+
+<!-- SPECIES -->
+
+<select
+id="species"
+class="input-field"
+required
+>
+
+
+<option value="">
+Select Species
+</option>
+
+
+<option>Dog</option>
+<option>Cat</option>
+<option>Cow</option>
+<option>Horse</option>
+<option>Rabbit</option>
+<option>Sheep</option>
+<option>Goat</option>
+<option>Pig</option>
+<option>Bird</option>
+
+</select>
+
+<input
+type="text"
+id="breed"
+placeholder="Breed (Labrador, Persian, etc)"
+class="input-field"
+>
+
+<!-- AGE INPUT -->
+
+<div class="age-container">
+
+<input
+type="number"
+id="age_value"
+placeholder="Age"
+class="input-field age-input"
+min="0"
+required
+>
+
+<select
+id="age_unit"
+class="input-field age-select"
+>
+
+<option value="months">
+Months
+</option>
+
+<option value="years">
+Years
+</option>
+
+</select>
+
+</div>
+
+<!-- SAVE BUTTON -->
+
+<button
+type="submit"
+class="login-btn"
+>
+Save Pet
+</button>
+
+</form>
+
+</div>
+
+</div>
+<script src="js/config.js"></script>
+<script src="js/add_pet.js"></script>
+
+</body>
+</html>

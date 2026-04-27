@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env
+
+# ML models (optional)
+*.pkl
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Node
+frontend/node_modules/
+node_modules/
+.env
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.log
+
+# Capacitor build
+frontend/android/
+frontend/dist/

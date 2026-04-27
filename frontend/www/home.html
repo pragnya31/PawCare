@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>PawCare Home</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+<div class="mobile-container vaccine-theme">
+
+<!-- HEADER -->
+
+<div class="home-header">
+
+<div>
+<div class="home-title">
+🐾 PawCare
+</div>
+
+<div class="home-sub">
+Smart Care for Happier Paws
+</div>
+</div>
+
+<button class="icon-btn" onclick="logout()">
+⎋
+</button>
+<button class="icon-btn" onclick="window.location.href='notifications.html'">🔔</button>
+
+</div>
+
+
+<!-- CONTENT -->
+
+<div class="content-scroll">
+
+<!-- PET SECTION -->
+
+<div class="section-card">
+
+<div class="section-row">
+
+<div class="section-title">
+My Pets
+</div>
+
+<a href="add_pet.html" class="mini-link">
+Add Pet
+</a>
+
+</div>
+
+<div class="pet-row" id="pet-list">
+
+
+<a href="add_pet.html" class="pet-chip">
+  <div class="pet-avatar add-pet">
+    +
+  </div>
+  <div class="pet-name">Add Pet</div>
+</a>
+
+
+</div>
+
+</div>
+
+
+<!-- QUICK ACCESS -->
+
+<div class="section-title" style="margin:8px 0 14px;">
+Quick Access
+</div>
+
+<div class="home-module-grid">
+
+<a href="diet.html" class="home-tab c-peach">
+<div class="tab-icon">🥗</div>
+<div class="tab-label">Diet Guide</div>
+</a>
+
+<a href="vaccination.html" class="home-tab c-blue">
+<div class="tab-icon">💉</div>
+<div class="tab-label">Vaccinations</div>
+</a>
+
+<a href="medical.html" class="home-tab c-mint">
+<div class="tab-icon">🩺</div>
+<div class="tab-label">Medical Records</div>
+</a>
+
+<a href="billing.html" class="home-tab c-lav">
+<div class="tab-icon">💳</div>
+<div class="tab-label">Billing</div>
+</a>
+
+<a href="appointments.html" class="home-tab home-tab-wide c-pink">
+<div class="tab-icon">📅</div>
+<div class="tab-label">Appointments</div>
+</a>
+
+</div>
+
+</div>
+
+
+<!-- MASCOT AI BUTTON -->
+
+<div class="mascot-container">
+
+<button class="mascot-fab" onclick="openChatbot()">
+<img src="images/mascot.jpg">
+</button>
+
+<div class="mascot-bubble">
+How may I help you?
+</div>
+
+</div>
+
+</div>
+<script src="js/config.js"></script>
+<script src="js/home.js"></script>
+
+</body>
+</html>

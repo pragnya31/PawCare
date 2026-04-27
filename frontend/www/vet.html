@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Vet Dashboard</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+<div class="mobile-container">
+
+<!-- HEADER -->
+
+<div class="home-header">
+
+<div>
+<div class="home-title">
+🧑‍⚕️ Vet Dashboard
+</div>
+
+<div class="home-sub">
+Manage patients and clinic records
+</div>
+</div>
+
+<button class="icon-btn" onclick="logout()">
+⎋
+</button>
+<button class="icon-btn" onclick="window.location.href='notifications.html'">🔔</button>
+
+</div>
+
+
+<!-- CONTENT -->
+
+<div class="content-scroll">
+
+<div class="section-card">
+
+<div class="section-row">
+
+<div class="section-title">
+Today’s Clinic
+</div>
+
+<span class="mini-link">
+Doctor Mode
+</span>
+
+</div>
+
+<p class="subtext" style="margin-bottom:0;">
+View patients, update records, manage bills, and track appointments.
+</p>
+
+</div>
+
+
+<!-- VET MODULES -->
+
+<div class="section-title" style="margin:8px 0 14px;">
+Vet Actions
+</div>
+
+<div class="home-module-grid">
+
+<a href="vet_patients.html" class="home-tab c-mint">
+<div class="tab-icon">🐾</div>
+<div class="tab-label">Patients</div>
+</a>
+
+<a href="vet_medical.html" class="home-tab c-blue">
+<div class="tab-icon">🩺</div>
+<div class="tab-label">Medical</div>
+</a>
+
+<a href="vet_vaccination.html" class="home-tab c-lav">
+<div class="tab-icon">💉</div>
+<div class="tab-label">Vaccination</div>
+</a>
+
+<a href="vet_billing.html" class="home-tab c-peach">
+<div class="tab-icon">💳</div>
+<div class="tab-label">Billing</div>
+</a>
+
+<a href="vet_appointments.html" class="home-tab home-tab-wide c-pink">
+<div class="tab-icon">📅</div>
+<div class="tab-label">Appointments</div>
+</a>
+
+</div>
+
+</div>
+
+
+<!-- MASCOT -->
+
+<div class="mascot-container">
+
+<button class="mascot-fab" onclick="openChatbot()">
+<img src="images/mascot.jpg">
+</button>
+
+<div class="mascot-bubble">
+How may I help you?
+</div>
+
+</div>
+</div>
+<script src="js/config.js"></script>
+<script src="js/vet_dashboard.js"></script>
+
+</body>
+</html>

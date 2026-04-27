@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Edit Pet</title>
+
+<link rel="stylesheet"
+href="css/styles.css">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+<div class="mobile-container">
+
+<button
+class="back-btn"
+onclick="goBack()"
+>
+←
+</button>
+
+<h2 class="title">
+✏️ Edit Pet
+</h2>
+
+<div class="top-circle"></div>
+
+<div class="card">
+
+<form id="editPetForm">
+
+<input
+type="text"
+id="name"
+placeholder="Pet Name"
+class="input-field"
+required
+>
+
+<select
+id="species"
+class="input-field"
+required
+>
+
+<option>Dog</option>
+<option>Cat</option>
+<option>Cow</option>
+<option>Horse</option>
+<option>Rabbit</option>
+<option>Sheep</option>
+<option>Goat</option>
+<option>Pig</option>
+<option>Bird</option>
+
+</select>
+
+<!-- AGE -->
+
+<div class="age-container">
+
+<input
+type="number"
+id="age_value"
+placeholder="Age"
+class="input-field age-input"
+required
+>
+
+<select
+id="age_unit"
+class="input-field age-select"
+>
+
+<option value="months">
+Months
+</option>
+
+<option value="years">
+Years
+</option>
+
+</select>
+
+</div>
+
+<button
+type="submit"
+class="login-btn"
+>
+Update Pet
+</button>
+
+</form>
+
+</div>
+
+</div>
+<script src="js/config.js"></script>
+<script src="js/edit_pet.js"></script>
+
+</body>
+</html>

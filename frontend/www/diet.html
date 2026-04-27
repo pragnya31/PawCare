@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Diet Assistant</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+<div class="mobile-container">
+
+<!-- Back Button -->
+
+<button
+class="back-btn"
+onclick="goBack()"
+>
+←
+</button>
+
+<!-- Food Guide Button (TOP RIGHT) -->
+
+<button
+class="guide-btn"
+onclick="toggleFoodGuide()"
+title="Food Guide"
+>
+🐾
+</button>
+
+<!-- TITLE (ONLY ONE) -->
+
+<h2 class="title">
+🥗 Diet Assistant
+</h2>
+
+<div class="top-circle"></div>
+
+<div class="card">
+
+<h3>Pet Diet Query</h3>
+
+<input
+type="text"
+id="animal"
+placeholder="Animal (dog/cat)"
+class="input-field"
+>
+
+<input
+type="text"
+id="condition"
+placeholder="Condition (vomiting, fever)"
+class="input-field"
+>
+
+<input
+type="text"
+id="food"
+placeholder="Food item (milk, rice)"
+class="input-field"
+>
+
+<button
+class="login-btn"
+onclick="askDiet()"
+>
+Check Diet
+</button>
+
+<hr>
+
+<!-- DIET RESULT -->
+
+<div id="diet-result"></div>
+
+<hr>
+
+<!-- =========================
+ FOOD GUIDE SECTION
+========================= -->
+
+<div
+id="food-guide-section"
+style="display:none;"
+>
+
+<h3>🐾 Pet Food Guide</h3>
+
+<select
+id="guide-animal"
+class="input-field"
+>
+
+<option value="">
+Select Animal
+</option>
+
+<option value="dog">Dog</option>
+<option value="cat">Cat</option>
+<option value="rabbit">Rabbit</option>
+<option value="cow">Cow</option>
+<option value="goat">Goat</option>
+<option value="sheep">Sheep</option>
+<option value="horse">Horse</option>
+<option value="pig">Pig</option>
+<option value="bird">Bird</option>
+
+</select>
+
+<button
+class="login-btn"
+onclick="loadFoodGuide()"
+>
+Load Guide
+</button>
+
+<div id="food-guide-result"></div>
+
+</div>
+
+</div>
+
+</div>
+<script src="js/config.js"></script>
+<script src="js/diet.js"></script>
+
+</body>
+</html>

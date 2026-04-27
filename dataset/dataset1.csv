@@ -1,0 +1,794 @@
+﻿animal,s1,s2,s3,s4,s5,severity,disease
+Bird,fluffed feathers,reduced appetite,no breathing issue,no sneezing,active,mild,Mild feather condition
+Bird,eye swelling,watery eyes,no discharge,active,normal appetite,mild,Eye irritation
+Bird,wing drooping,weakness,no discharge,no itching,no breathing issue,mild,Minor weakness
+Bird,eye crust,blinking,no swelling,no itching,active,mild,Eye irritation
+Bird,feather pecking,itching,no wounds,active,no breathing issue,mild,Feather behavior issue
+Bird,uneven feathers,skin dryness,no wounds,active,active,mild,Skin dryness
+Bird,slow flying,weak wings,no discharge,resting more,no breathing issue,mild,Flight weakness
+Bird,loss of chirping,fatigue,no swelling,fatigue,no breathing issue,mild,Low energy
+Bird,ruffled feathers,loss of appetite,weakness,reduced movement,fluffed feathers,moderate,Mild avian infection
+Bird,mild breathing issue,open mouth breathing,coughing,nasal discharge,mild weakness,moderate,Respiratory irritation
+Bird,feather loss,scratching,bald spots,feather damage,itching,moderate,Feather condition issue
+Bird,watery droppings,lethargy,dehydration,loss of appetite,weakness,moderate,Digestive imbalance
+Birds,Lepatomegaly,Splenomegaly,Vomiting,Swollen,Shaking oh head,Emergency,Enteritis / Infection
+Birds,Balance problem,Abdominal destention,Neck Paralysis,Weight loss,Pains,Emergency,Systemic Infection (Salmonella / Viral)
+Birds,Legness,Paresis,Coughing,Weight loss,Shortness of breath,Emergency,Newcastle Disease / Neuro Disease
+Birds,Fever,Sour Throat,Mortality,Muscle aches,Abnormalities,Emergency,Avian Influenza / Severe Respiratory Disease
+Birds,Forthy eye,Torticollis,Weakness,Swelling,Emaciation,Emergency,Respiratory Infection
+Birds,Inappentence,Diarrhea,Tremors of the head,Dehydration,Weight loss,Emergency,Neurological Infection
+Birds,Lack of walking,Lack of flying,Roughened,Dehydration,Pains,Emergency,Severe Infection
+Birds,Enlarged Thymus,Obstructed Lungs,Lethargy,Skin rashes,Weight loss,Emergency,Skin Infection / Mites
+Birds,Fever,Difficultty in Breathing,Yellow Eye,Sneezing,Diphtherictic,Emergency,Respiratory Infection
+Birds,Heavy Breathing,Yellow in beak,Tail_Bobbing,Weakness,Sleeping Excessively,Emergency,Avian Influenza / Severe Infection
+Birds,Puffed_up Feather,Less Eat,Headache,Half-closed eye,Seizures,Emergency,Respiratory Distress
+Birds,Fever,Diarrhea,Swollen Abdomen,Vomiting,Difficulty in Breathing,Emergency,Neurological Disease
+Birds,Pale comb,Lame,Death,Swolling of joint,Eye closed,Emergency,Respiratory Infection
+Birds,Lethargy,Loss of appetite,Difficulty in Swallowing,Weakness,Vision Problem,Emergency,Severe Infection (Avian Flu)
+Birds,Emaciation,Difficulty in breathing,Vomiting,Weakness,Diarrhea,Emergency,Throat Infection / Neurological Issue
+Birds,Liquid Dropping,Exhaustion,Ataxia,Lethargy,Seizures,Emergency,Severe Infection
+Birds,Undigested in their feces,Loss of Appetite,Loss of pigment,Weakness,Bloody in feather,Emergency,Neurological Disease
+Birds,Sharp Feather,Clubbed Feather,Eye disharge,Loss of powder down,Diarrhea,Emergency,Severe Digestive Disease
+Birds,Ruffled Appearance,Loss of Appetite,Vomiting,Green Dropping,Nasal Discharge,Emergency,Nutritional Deficiency / Infection
+Birds,Watery Eyes,Eye closed,Weight loss,Sneezing,Nervous Issue,Emergency,Parasites / Stress
+Birds,Bony Lesion,Skin Rashes,Ataxia,Anorexia,Weakness,Emergency,Neurological / Infection
+Birds,Tremor of head and neck,Blindness,Kicking at the belly,Exercise in tolerance,Pains,Emergency,Metabolic Bone Disease
+Birds,lethargy,loss of appetite,ruffled feathers,diarrhea,weakness,emergency,Bacterial Infection
+Birds,heavy breathing,nasal discharge,sneezing,coughing,lethargy,emergency,Respiratory Infection
+Birds,swollen abdomen,loss of appetite,weight loss,weakness,diarrhea,emergency,Internal Infection
+Birds,seizures,tremors,loss of balance,weakness,lethargy,emergency,Neurological Disorder
+Birds,green droppings,diarrhea,lethargy,dehydration,weight loss,emergency,Avian Influenza
+Birds,bloody stool,weakness,weight loss,lethargy,dehydration,emergency,Internal Bleeding
+Birds,eye discharge,redness,swelling,pain,infection,emergency,Eye Infection
+Birds,feather loss,itching,red patches,hair loss,skin damage,emergency,Skin Infection
+Birds,loss of appetite,weight loss,lethargy,fatigue,dehydration,emergency,Malnutrition
+Birds,weakness,lethargy,weight loss,dehydration,collapse,emergency,Shock
+Birds,coughing,sneezing,nasal discharge,labored breathing,fever,emergency,Bronchitis
+Birds,vomiting,weakness,loss of appetite,fatigue,dehydration,emergency,Digestive Infection
+Birds,diarrhea,dehydration,weakness,lethargy,weight loss,emergency,Severe Diarrhea
+Birds,nasal discharge,coughing,fatigue,weakness,infection,emergency,Upper Respiratory Infection
+Birds,tremors,loss of control,weakness,collapse,death risk,emergency,Neurotoxicity
+Birds,paralysis,weakness,no movement,paralysis,complete paralysis,emergency,Spinal Injury
+Birds,drooping wings,lethargy,depression,weakness,weight loss,emergency,Severe Weakness Syndrome
+Birds,weight loss,loss of appetite,weakness,dehydration,collapse,emergency,Chronic Disease
+Birds,ruffled feathers,loss of appetite,fatigue,weakness,dehydration,emergency,Infection Severe
+Birds,sneezing,runny nose,coughing,fatigue,moderate fever,emergency,Allergy Severe
+Birds,lethargy,fatigue,weakness,dehydration,collapse,emergency,Organ Failure
+Birds,weak legs,difficulty standing,pain,lameness,weakness,emergency,Bone Disorder
+Birds,yellow droppings,weakness,lethargy,diarrhea,dehydration,emergency,Gut Infection
+Birds,eye swelling,redness,swelling,pain,infection,emergency,Eye Disease
+Birds,difficulty flying,weakness,fatigue,difficulty flying,injury,emergency,Wing Injury
+Birds,excessive sleeping,fatigue,sleeping more,resting more,low energy,emergency,Fatigue Syndrome
+Birds,dehydration,sunken eyes,weakness,lethargy,fatigue,emergency,Dehydration Severe
+Birds,shaking,jerking,tremors,collapse,seizures,emergency,Toxic Reaction
+Birds,beak deformity,abnormal growth,beak issues,pain,difficulty eating,emergency,Beak Disorder
+Birds,feather plucking,itching,bald patches,scratching,skin damage,emergency,Feather Disease
+Birds,loss of balance,falling,weakness,falling,injury,emergency,Balance Disorder
+Birds,convulsions,loss of control,seizures,collapse,death risk,emergency,Epilepsy
+Birds,respiratory distress,coughing,difficulty breathing,weakness,severe distress,emergency,Lung Infection
+Birds,open mouth breathing,gasping,distress,distress,breathing failure,emergency,Respiratory Failure
+Birds,tail bobbing,rapid breathing,weakness,fatigue,moderate distress,emergency,Breathing Disorder
+Birds,fatigue,low energy,fatigue,sleeping more,low energy,emergency,Low Energy Condition
+Birds,thin body,weakness,lethargy,low energy,fatigue,emergency,Severe Malnutrition
+Birds,dull feathers,rough coat,poor condition,fatigue,weakness,emergency,Feather Condition
+Birds,red eyes,swelling,infection,pain,infection,emergency,Eye Infection Severe
+Birds,scabs on skin,itching,scaling,bleeding,pain,emergency,Skin Disease
+Birds,swollen feet,pain,swelling,pain,infection,emergency,Foot Infection
+Birds,difficulty perching,falling,weakness,falling,weakness,emergency,Nerve Disorder
+Birds,weak grip,fatigue,lethargy,weakness,fatigue,emergency,Muscle Weakness
+Birds,watery eyes,blinking,clear discharge,eye discharge,infection,emergency,Eye Irritation
+Birds,head tilt,loss of balance,confusion,falling,neurological signs,emergency,Brain Disorder
+Birds,neck twisting,twisting,muscle stiffness,rigidity,severe distress,emergency,Neurological Disease
+Birds,fever,chills,infection,fatigue,infection,emergency,Viral Infection
+Birds,pale comb,weakness,loss of appetite,collapse,death risk,emergency,Circulatory Failure
+Birds,slow movement,fatigue,weakness,slow movement,fatigue,emergency,Energy Loss
+Birds,decreased activity,low energy,fatigue,reduced activity,low energy,emergency,General Weakness
+birds,slight featherloss,active,Normal appetite,nowounds,no itching,mild,Minor feather molt (normal shedding)
+birds,mild sneezing,active,Normal appetite,no discharge,no breathing issue,mild,Mild dust irritation
+birds,slight lethargy,eating normal,no weight loss,no diarrhea,resting more,mild,Mild fatigue / minor stress
+birds,watery eyes,blinking,active,normal eating,no swelling,mild,Eye irritation
+Birds,mild sneezing,watery eyes,normal appetite,no swelling,no fever,mild,Mild Cold
+Birds,slight lethargy,sleeping more,no fever,active,mild fatigue,mild,Mild Fatigue
+Birds,normal eating,normal appetite,active,normal eating,healthy,mild,Healthy Condition
+Birds,active,normal activity,normal feathers,active,healthy,mild,Normal
+Birds,minor feather loss,no wounds,no itching,no swelling,no issue,mild,Minor Feather Issue
+Birds,resting more,sleeping more,,,,mild,Resting Condition
+Birds,,Loss of Appetite,Stress,Coughing,Pains,Mild ,Metabolic / Digestive Issue
+Birds,Discharge From eyes,Lethargy,Coughing,Sneezing,Fatique,Mild ,Skin Infection / Parasites
+Birds,Stripped remiges,Less Feather growth,Ruffled feathers,Defienciency in vitamin,Diarrhea,Moderate,
+Birds,Apathy,Depression,Dilation of duodenum,Cloacal pasting,Congestion,Moderate,Nutritional Deficiency
+Birds,Difficulty in feeding,Preening,Weakness,Beak overgrowth,Anemia,Moderate,Severe Infection (Avian Flu)
+Birds,Fever,Loss of appetite,Ear infection,Depression,Nasal Discharge,Moderate,Nutritional Deficiency
+Birds,Skin rashes,Small and yellow bumps,Swelling,Dry Scabs,Lameness,Moderate,Severe Weakness / Infection
+Birds,Scabs On feet,Redness ,Trachea,Thickening of skin,Pains,Moderate,Fowl Pox
+Birds,Fluffed Feather,Loss of appetite,Coughing,Vomiting,Snoring,Moderate,Severe Respiratory Disease
+Birds,Tail Wagging,Straining,Lethargy,Weakness,Diarrhea,Moderate,Severe GI + Infection
+Birds,Overweight,Loss of Appetite,Ruffled feathers,Depression,Diarrhea,Moderate,GI Infection
+Birds,Skin infection,Secondary Infection,Coughing,Depression,Shaking oh head,Moderate, Respiratory Issue
+Birds,Fever,Chills,Retarded Growth,Chest Pain,Chest Pain,Moderate,Cold / Respiratory Infection
+Birds,Sinuses,Swollen Eyelids,Skin rashes,Sneezing,Misshapen Beak,Moderate,Bacterial Infection (Salmonella)
+Birds,Feather Loss,Feather Plucking,Coughing,Itching,Nasal Discharge,Moderate,Sinus Infection
+Birds,eye blinking,normal blinking,clear eyes,no discharge,healthy,moderate,Eye Irritation Mild
+Birds,light cough,mild sneezing,normal breathing,no distress,no issue,moderate,Mild Cough
+Birds,soft stool,normal appetite,no dehydration,no pain,healthy,moderate,Digestive Mild
+Birds,normal behavior,playful,normal fur,active,healthy,moderate,Normal Condition
+Birds,slight weakness,low energy,active,resting more,low energy,moderate,Mild Weakness
+cat,Pnemonia,Loss of  appetite,Eye disharge,Lameness,Arthritis,Emergency,Feline Calicivirus
+cat,Fever,Seizures,Hydrophobia,Jaw is dropped,Shyness or aggression,Emergency,Rabies
+cat,Bloody Urine,Diffculty breathing,Vomiting,Weight loss,Anorexia,Emergency,Urinary Tract Infection
+cat,Dark stool,bloody in feces,diarrhea,vomitting,pain,Emergency,Gastroenteritis
+cat,Loss of eat,Difficulty in breathing,Swelling ,Lameness,Neurologic abnormalities,Emergency,Severe Infection
+cat,Dark or black face,Diarrhea,Vomiting,Blood in faces,Pain,Emergency,Parvovirus
+cat,Jaundice,Difficulty in breathing,Seizuers,Lethargy,Pale gums,Emergency,Liver Disease
+cat,Sickness,Loss of  appetite,Vomiting,Weight loss,Raised growth or bump,Emergency,Tumor
+cat,Nasal Bleeding,Diffulty chewing,Swelling ,Weight loss,Anorexia,Emergency,Dental Disease
+cat,Ulcers,Lesions ,Scabs,Lumps,"Bumps(black,grey or red)",Emergency, skin infection or tumor
+cat,Shaking head,Scartching ear,Black on ear,Bad smell,Red and inflammation ear,Emergency,Ear Infection (Otitis)
+cat,Attacks,Loss of  appetite,Coughing,Weight loss,Periodic vommiting,Emergency,Respiratory Infection
+cat,Blood stool,Diarrhea,Coughing,Weight loss,Anemia,Emergency,Parvovirus / severe worm infestation
+cat,Polyuria,Loss of  appetite,Vomiting,Weight loss,Polydipsa,Emergency,Kidney Disease
+cat,Exessive Urination,Change in gait,Vomiting,Weight loss,Inability to jump,Emergency,Kidney Failure
+cat,Convulsion,Loss of consciousness,chewing,Twitching,Salivating,Emergency,Poisoning
+cat,Wheezing,Rapid Breathing,Coughing,Swallowing,Effort to breath,Emergency,Asthma / Pneumonia
+cat,Jaundice,Weakness,Lethargy,Weight loss,Anorexia,Emergency,Liver Disease
+cat,Skin irritation,Scartching,Lethargy,Hair loss,Excessive grooming,Emergency,Fleas / Allergies
+cat,Floopy muscle,Speech delay,Intellectual disability,Walking problem,Eye movements,Emergency,Neurological Disorder 
+cat,Sensitivity to bright light,Disharge from affected eye,Inflammation,Clouded cornea,Rubbing eye,Emergency,Eye Infection / Corneal Ulcer
+cat,Tenderness,Erythema,Swelling ,Scartch,Pain,Emergency,Injury / Infection
+cat,Nausea,Loss of appetite,Vomiting,Firm,Distended stomach,Emergency,Gastric Dilatation (Bloat)
+cat,Fever,Swelling  in the bite area,Lethargy,Limp,Pain,Emergency,Infected Bite / Abscess / Rabies risk
+cat,Fever,Loss of appetite,Eyeproblem,Liver disease,Nuerological,Emergency,Severe Infection
+Cat,high fever,chills,loss of appetite,rapid breathing,severe dehydration,emergency,Panleukopenia
+Cat,vomiting,blood in vomit,lethargy,shock,death risk,emergency,Gastritis Severe
+Cat,diarrhea,dehydration,shock,collapse,collapse,emergency,Enteritis
+Cat,labored breathing,gasping,cyanosis,open mouth breathing,extreme distress,emergency,Respiratory Failure
+Cat,seizures,loss of consciousness,no response,no movement,brain damage,emergency,Epilepsy Severe
+Cat,lethargy,weight loss,fever,loss of appetite,extreme weakness,emergency,Chronic Illness
+Cat,bloody urine,pain,infection,organ damage,internal bleeding,emergency,Urinary Infection Severe
+Cat,loss of appetite,vomiting,dehydration,fatigue,organ failure,emergency,Anorexia Condition
+Cat,extreme weakness,fatigue,depression,lethargy,collapse,emergency,Shock Syndrome
+Cat,abdominal pain,bloating,diarrhea,weakness,shock,emergency,Gastric Ulcer
+Cat,paralysis,dragging legs,no movement,no movement,complete paralysis,emergency,Spinal Injury
+Cat,pale gums,fatigue,pale tongue,collapse,collapse,emergency,Anemia Severe
+Cat,rapid breathing,panting,nasal discharge,labored breathing,death risk,emergency,Respiratory Distress
+Cat,collapse,fainting,weakness,unconsciousness,cardiac arrest,emergency,Cardiac Arrest
+Cat,tremors,muscle twitching,high temperature,rapid pulse,shock,emergency,Neurotoxicity
+Cat,dehydration,sunken eyes,dry gums,collapse,death risk,emergency,Severe Dehydration
+Cat,aggression,biting behavior,aggression,aggression,rabies signs,emergency,Rabies
+Cat,head tilt,vomiting,nausea,lethargy,vomiting,emergency,Ear Infection Severe
+Cat,vision loss,bumping objects,confusion,falling,blindness,emergency,Optic Damage
+Cat,difficulty walking,pain,restlessness,muscle stiffness,distress,emergency,Orthopedic Injury
+Cat,drooling,foam mouth,difficulty swallowing,choking,death risk,emergency,Tetanus
+Cat,weight loss,fatigue,weakness,collapse,collapse,emergency,Malnutrition
+Cat,black stool,blood in stool,dark stool,tarry stool,internal bleeding,emergency,GI Bleeding
+Cat,weak pulse,fatigue,depression,inactivity,shock,emergency,Circulatory Failure
+Cat,distended abdomen,pain,bloating,abdominal pain,distress,emergency,Bloat
+Cat,shivering,jerking,muscle stiffness,spasms,seizures,emergency,Toxic Shock
+Cat,continuous crying,restlessness,whining,weakness,extreme weakness,emergency,Pain Syndrome
+Cat,eye discharge,red eyes,vision loss,eye discharge,infection,emergency,Eye Infection
+Cat,severe itching,skin lesions,redness,scratching,skin damage,emergency,Dermatitis Severe
+Cat,persistent sneezing,runny nose,coughing,sneezing,fatigue,emergency,Allergic Rhinitis
+Cat,ear discharge,head shaking,active,normal appetite,ear infection,emergency,Ear Infection Mild
+Cat,skin redness,itching,ear odor,scratching,irritation,emergency,Skin Allergy Mild
+Cat,hair thinning,dry skin,red patches,dry patches,hair loss,emergency,Coat Issue
+Cat,loss of appetite,weakness,itching,bald spots,low energy,emergency,Low Appetite Condition
+Cat,joint stiffness,pain,reduced appetite,fatigue,pain,emergency,Early Arthritis
+Cat,nasal discharge,eye discharge,stiffness,reduced movement,infection,emergency,Mild Infection
+Cat,difficulty jumping,limping,sneezing,nasal discharge,weakness,emergency,Mobility Issue
+Cat,weight loss,fatigue,weak legs,difficulty jumping,fatigue,emergency,Nutritional Deficiency
+Cat,swollen paw,pain,lethargy,weakness,swelling,emergency,Joint Swelling
+Cat,fever,lethargy,warm joints,pain,infection,emergency,Viral Fever
+Cat,fever,eye discharge,weakness,vomiting,infection,emergency,Respiratory Infection
+Cat,fever,loss of appetite,pain,nasal discharge,infection,emergency,Bacterial Fever
+Cat,fever,nasal discharge,infection,eye discharge,infection,emergency,Parasitic Infection
+Cat,fever,vomiting,dehydration,dehydration,infection,emergency,Systemic Infection
+Cat,vomiting,loss of appetite,weakness,weakness,infection,emergency,Acute Vomiting Syndrome
+Cat,vomiting,diarrhea,lethargy,lethargy,infection,emergency,Chronic Vomiting Disorder
+Cat,vomiting,weight loss,fatigue,fatigue,infection,emergency,Toxic Ingestion
+Cat,vomiting,weakness,weakness,weakness,infection,emergency,Food Reaction
+Cat,vomiting,lethargy,lethargy,infection,infection,emergency,GI Infection
+Cat,lethargy,vomiting,infection,pain,infection,emergency,Chronic Lethargy
+Cat,lethargy,fatigue,pain,weakness,infection,emergency,Weakness Syndrome
+Cat,lethargy,weight loss,weakness,fatigue,infection,emergency,Immune Disorder
+Cat,lethargy,loss of appetite,fatigue,dehydration,infection,emergency,Fatigue Syndrome
+Cat,lethargy,weakness,dehydration,pain,infection,emergency,Energy Deficiency
+Cat,diarrhea,dehydration,pain,weakness,infection,emergency,Acute Diarrhea
+Cat,diarrhea,pain,weakness,lethargy,infection,emergency,Chronic Diarrhea
+Cat,diarrhea,lethargy,lethargy,fatigue,infection,emergency,Intestinal Infection
+Cat,diarrhea,fatigue,fatigue,infection,infection,emergency,Parasitic Diarrhea
+Cat,diarrhea,vomiting,infection,coughing,infection,emergency,Food Intolerance
+Cat,coughing,loss of appetite,sneezing,difficulty breathing,infection,emergency,Upper Respiratory Infection
+Cat,coughing,runny nose,infection,eye discharge,infection,emergency,Bronchitis
+Cat,coughing,difficulty breathing,infection,sneezing,infection,emergency,Lung Infection
+Cat,coughing,eye discharge,infection,fatigue,infection,emergency,Allergy Respiratory
+Cat,coughing,sneezing,infection,collapse,infection,emergency,Cold Infection
+Cat,seizures,wheezing,loss of control,jerking,infection,emergency,Neurological Disorder
+Cat,seizures,collapse,spasms,no breathing,infection,emergency,Brain Infection
+Cat,seizures,tremors,collapse,weakness,infection,emergency,Convulsion Disorder
+Cat,seizures,unconsciousness,fatigue,fatigue,infection,emergency,Epileptic Attack
+Cat,seizures,weakness,weakness,pain,infection,emergency,Neuro Disease
+Cat,weakness,fatigue,pain,pain,infection,emergency,Muscle Disorder
+Cat,weakness,low energy,pain,pain,infection,emergency,Joint Disorder
+Cat,weakness,pain,pain,pain,infection,emergency,Bone Disease
+Cat,weakness,limping,pain,pain,infection,emergency,Pain Disorder
+Cat,weakness,stiffness,pain,,infection,emergency,Inflammation Condition
+Cat,pain,reduced movement,loss of appetite,lethargy,infection,emergency,Injury or Infection
+Cat,pain,fever,lethargy,loss of appetite,weakness,emergency,Systemic Infection
+Cat,pain,vomiting,lethargy,dehydration,loss of appetite,emergency,Gastrointestinal Infection
+Cat,swelling,redness,heat in area,limping,pain,emergency,Abscess
+Cat,pain,difficulty walking,stiffness,weakness,swelling,emergency,Orthopedic Injury
+Cat,loss of appetite,pain,lethargy,fever,dehydration,emergency,Severe Infection
+Cat,seizures,loss of consciousness,weakness,tremors,lethargy,emergency,Neurological Disorder
+Cat,paralysis,weakness,difficulty walking,loss of appetite,lethargy,emergency,Spinal Injury
+Cat,eye discharge,redness,swelling,vision issues,pain,emergency,Eye Infection Severe
+cat,Fever,Mild sneezing,Coughing,Nasal,Ocular discharge,Mild,Cold / Respiratory Infection
+cat,mild sneezing,watery eyes,normal appetite,active,no fever,mild,Mild cold
+cat,occasional vomitting,grooming normal,active,slight appetite loss,no pain,mild,Hairball issue
+cat,mild scratching,no wounds,normal fur,active,normal appetite,mild,Mild skin allergy
+cat,soft stool,playful,normal drinking,no dehydration,mild discomfort,mild,Mild digestive upset
+cat,eye discharges,blinking,normal behaviour,no swelling,eating well,mild,Mild eye infection
+Cat,mild sneezing,watery eyes,normal appetite,no pain,active,mild,Mild respiratory infection
+Cat,eye discharge,sneezing,normal eating,no swelling,no fever,mild,Mild eye infection
+Cat,normal appetite but less active,resting more,no dehydration,normal drinking,no swelling,mild,Low energy
+Cat,slight swelling,redness,no pain,mild discomfort,normal appetite,mild,Minor swelling
+Cat,dry skin,flaky skin,no infection,no bleeding,healthy coat,mild,Dry skin condition
+Cat,reduced grooming,dull coat,no wounds,normal activity,normal appetite,mild,Coat dullness issue
+Cat,hiding behavior,reduced eating,no fever,eating less,no pain,mild,Behavioral stress
+Cat,reduced play,low energy,normal eating,active,no fever,mild,Low activity condition
+Cat,loss of curiosity,sleeping more,no pain,active,normal eating,mild,Low activity
+Cat,restlessness,panting,no wounds,mild discomfort,active,mild,Heat discomfort
+Cat,sleeping more,low appetite,normal behavior,resting more,normal appetite,mild,Energy loss
+Cat,avoiding light,eye discharge,no swelling,normal eating,no fever,mild,Eye irritation
+Cat,isolation,loss of appetite,no fever,mild discomfort,no pain,mild,Behavioral change
+Cat,sudden hiding,low appetite,no injury,resting more,normal appetite,mild,Mild digestive issue
+Cat,coughing,runny nose,sleeping more,reduced activity,active,mild,Mild Viral Infection
+Cat,soft stool,normal appetite,no fever,active,no pain,mild,Minor Digestive Issue
+Cat,itching,scratching,playful,no dehydration,active,mild,Flea Allergy
+Cat,watery eyes,blinking,no wounds,normal fur,eating well,mild,Eye Irritation
+Cat,sneezing,runny nose,normal behaviour,no swelling,no breathing issue,mild,Seasonal Cold
+Cat,mild sneezing,watery eyes,normal appetite,active,no fever,mild,Sensational cold
+cat,Fever,Eye ulcer,Congestion,Depression,Pink eye,Moderate,Feline Herpesvirus
+cat,Appetite varies,Diarrhea,Vomiting,Weight loss,Pain,Moderate,Gastroenteritis
+cat,Loss of eat,Feels unwell,Lethargy,Weight loss,Skin issue,Moderate,Chronic Infection
+cat,Gas,Loss of  appetite,Blood in stool,Stomach growling,Black stool,Moderate,Gastric Ulcer
+cat,Nasal discharge,Nosebleeds,inflamed nostrils,Sneezing,Lound breathing,Moderate,Respiratory Infection
+cat,Lession on cat skin,Dandruff in cat coat,Red patches,Hair loss,Skin issue,Moderate,Fungal Infection
+cat,Lethargy,Diarrhea,Vomiting,Discharge from eye,Anorexia,Moderate,Viral Infection
+cat,Fever,Diarrhea,Vomiting,Cramps,Dehydration,Moderate,Parvovirus / Gastroenteritis
+cat,Fever,Diarrhea,Vomiting,Salivation,Decrease appetite,Moderate,Poisoning / Rabies (if severe)
+cat,Scaly patches of skin,Sore,Scabs,Scartch,Hair loss,Moderate,Fungal Infection
+cat,Fatty stool,Diarrhea,Vomiting,Weight loss,Pain,Moderate,Pancreatitis
+Cat,nasal discharge,coughing,sneezing,eye discharge,watery eyes,moderate,Upper respiratory infection
+Cat,reduced appetite,vomiting,fatigue,mild discomfort,no fever,moderate,Mild infection
+Cat,high fever,loss of appetite,fatigue,vomiting,moderate fever,moderate,Flu
+Cat,vomiting,fatigue,dehydration,fatigue,moderate dehydration,moderate,Food Poisoning
+Cat,diarrhea,vomiting,weakness,weakness,pain,moderate,Bacterial Infection
+Cat,limping,pain,joint swelling,swelling,fatigue,moderate,Ligament Injury
+Cat,lethargy,low energy,loss of appetite,nausea,low energy,moderate,Digestive Disorder
+Cat,skin lesions,itching,redness,hairloss,swelling,moderate,Dermatitis
+Cattle,slight swelling,redness,heat,pain,swelling,moderate,Inflammation
+Cattle,lethargy,reduced activity,fatigue,less movement,slow response,moderate,Mild infection
+Cattle,mild fever,loss of appetite,mild cough,nasal discharge,sneezing,moderate,Respiratory infection
+Cattle,swelling in udder,warm udder,pain,hardness,mild pain,moderate,Early mastitis
+Cattle,reduced milk,weight loss,low appetite,low milk output,fatigue,moderate,Nutritional deficiency
+Cattle,mild lameness,stiff movement,joint stiffness,slow walking,mild swelling,moderate,Joint stiffness
+Cattle,udder warmth,pain,swelling,warm udder,fatigue,moderate,Early mastitis
+Cattle,slow walking,low milk output,reduced appetite,slow response,mild pain,moderate,Joint stiffness
+Cattle,milk discoloration,fatigue,no infection,pain,fatigue,moderate,Milk quality issue
+Cattle,joint swelling,stiff joints,pain,swelling,fatigue,moderate,Joint inflammation
+Cattle,reduced feeding,weight loss,reduced appetite,fatigue,fatigue,moderate,Nutrition deficiency
+Cattle,reduced chewing,lethargy,no wounds,active,fatigue,moderate,Feeding issue
+Cattle,udder swelling,reduced milk,reduced appetite,pain,fatigue,moderate,Udder infection early
+chicken,loss of appetite,diarrhea,swollen purple wattle,Swollen comb,Lameness,Emergency,Avian Influenza
+chicken,loss of appetite,thirst,ruffled feathers,Closed eyes,Diarrhea,Emergency,Coccidiosis
+Chicken,Weakness,Yellow or green dropping,Purplish combs,Wattles,Drop on egg production,Emergency,Respiratory infection
+Chicken,Neck paralysis,Diarrhea,ruffled feathers,Labored breathing,Weakness,Emergency,Avian Influenza
+Chicken,Facial Swelling,Lacrimation,Diarrhea,Anorexia,Nasal Discharge,Emergency,Infectious Coryza
+Chicken,loss of appetite,Depression,Paralyzed leg,Weight loss,Anemia,Emergency,Marek’s Disease
+Chicken,Dejection,Loss of appetite,Slow growth,Diarrhea,Lesion,Emergency,Marek’s Disease
+Chicken,Severe swellimg,Heavy Breathing,Diarrhea,Weight loss,Pain,Emergency,Avian Influenza
+chicken,loss of appetite,diarrhea,ruffled feathers,Weight loss,Inability to absorb nutrients,Moderate,Coccidiosis
+chicken,egg production decreases,stunted growth,Blindness,Distinctive bumps,Facial swelling,Moderate,Fowl Pox
+Chicken,Edema,diarrhea,Nasal Discharge,Decresed egg production,Sneezing,Moderate,Infectious Coryza
+Chicken,Drooping wings,Depression,Nasal Discharge,Coughing,Greenish diarrhea,Moderate,Respiratory infection
+Chicken,Weakness,Diarrhea,High moratality,Dehydration,Anorexia,Moderate,
+Chicken,reduced egg laying,lethargy,soft shell eggs,thin eggshell,fatigue,moderate,Egg production issue
+Chicken,pale comb,diarrhea,weight loss,dehydration,weakness,moderate,Digestive issue
+Chicken,reduced movement,feather loss,scratching,mild discomfort,active,moderate,Feather loss condition
+Chicken,loss of balance,diarrhea,weak legs,resting more,weakness,moderate,Digestive imbalance
+Chicken,open beak breathing,fatigue,no injury,normal activity,no breathing issue,moderate,Respiratory issue
+Chicken,egg shell thinning,weakness,fatigue,resting more,weakness,moderate,Calcium deficiency
+Chicken,comb discoloration,weakness,reduced movement,fatigue,weakness,moderate,Weakness condition
+Chicken,neck stretching,panting,no wounds,fatigue,weakness,moderate,Respiratory strain
+Chicken,slow egg laying,diarrhea,weak legs,weakness,weakness,moderate,Egg production issue
+cow,Fever,weakened legs,los of the ability to walk,Weight loss,Lameness,Emergency,Nervous disease / poisoning
+cow,Fever,Distress,Trembling,Staggering,Convulsion,Emergency,poisoning
+cow,Fever,Animal become lame,Prostrat,Painfull Swalling,Lameness,Emergency,Foot and Mouth Disease
+cow,Fever,Difficulty in breathing,Dribbling of saliva,Inability of Swalllon Feeding,Moist and painfull,Emergency,Foot and Mouth Disease
+cow,Fluid Faeces on blood and muscle,Sudden Death,Blooody Fluid,Red Diarrhea,Faeces are streake with blood,Emergency,Hemorrhagic disease
+cow,Fever,PneumoniaÂ ,Stand with head droping,Weight loss,Abnormal behaviour,Emergency,Respiratory infection
+cow,Fever,Slightly Swollen,Lession on the skin,Milky Hard,Papules appear on teats anad udder,Emergency,Lumpy Skin Disease
+cow,Fever,Dull,Hind quarted soil,Animal stop feed,Decrease in milk production,Emergency,Bovine Respiratory Disease
+cow,Severe,Diarrhea,Blood on faces,Appetite,Milk reduce,Emergency,Hemorrhagic Enteritis
+cow,Fever,Depression,Relunctance to move,Salivation,Nasal Discharge,Emergency,Bovine Respiratory Disease
+cow,Normal appetite,Diarrhea,Swelling may occur under jaw,Weight loss,Drop in milk production,Emergency,Bottle jaw (worms)
+cow,Swelling on leg,Heat,Hardness,Redness,Pain,Emergency,Cellulitis / Abscess
+cow,Inability to stand ,Diarrhea,Bottle Jaw,Pot belly,Dry Hair coat,Emergency,Bottle jaw (worms)
+cow,Excitability,Nervousness,loss of appetite,Hyper sensitivity,Weakness,Emergency,Severe metabolic disease
+cow,Fever,Depression,Attack,Bite other animals,Pain,Emergency,Rabies
+cow,Fever,Difficulty in breathing,Coughing,Painfull,Eye become dull,Emergency,Pneumonia
+cow,Fever,Ulcer on gum,Red eye,Yellowish Discharge,Bloody Diarrhea,Emergency,Hemorrhagic disease
+cow,Fever,Diarrhea,Coughing,Consistency of milk,Pain,Emergency,Mastitis / Infection
+cow,Animal gets uneasy,Difficulty in breathing,Difficult in respiration,Excessive production,Stamping And pedding of hind eye,Emergency,Heat Stress
+cow,loss in weight,emaciation,loss of appetite,Weakness,diarrhoea,Moderate,Parasitic infection
+cow,Fever,weakened legs,los of the ability to walk,Mammary glads,Fluif filled blisters,Moderate,Mastitis
+Deer,Fever,Severe headache,Vomiting,Coughing,Fatique,Emergency,Viral Infection
+Deer,Fever,Tiredness,Swollen kidney,Hematuria,Muscle aches,Emergency,Kidney Infection
+Deer,Fever,Diarrhea,Decreased appetite,Vomiting,Bloody,Emergency,Gastroenteritis
+Deer,Gas,Diarrhea,Abdominal discomfort,Vomiting,Nausea,Emergency,Digestive Disorder
+Deer,Drooping ears,Lack of coordination,Drooling,Wasting,Listlessness,Emergency,Neurological Disease
+Dog,Fever,Diarrhea,Vomiting,Weight loss,Dehydration,Emergency,Parvovirus (Parvo)
+Dog,Fever,Diarrhea,Coughing,Vomiting,Anorexia,Emergency,Severe Viral Infection
+Dog,Fever,Respiratory distress,Seizuers,Hyperesthesia,loss of apetite,Emergency,Rabies / Severe Poisoning
+Dog,Ulcers,Diarrhea,Poor Appetite,Tarry Stool,Enlarged lymph nodes,Emergency,Gastrointestinal Ulcer / Cancer / Severe Infection
+Dog,Facial Swelling,Bloody Drool,Foul Breath,Unable To Eat,Lossened Teeth,Emergency,Dental Disease / Oral Tumor
+Dog,Fever,Difficulty breathing,Thrist and urination,Weight loss,Enlarged lymph nodes or Swelling,Emergency,Diabetes / Kidney Disease / Infection
+Dog,Short term lethargy,Loss of  appetite,Weekness in the back legs,Rapid Heart Rate,Week pulse,Emergency,Heart Disease / Neurological Disorder
+Dog,Swollen lymph nodes,Difficulty walking,Back Pain,Lethargy,Vaginal Discharge,Emergency,Pyometra (uterine infection)
+Dog,Fever,Diarrhea,Abdominal pain,Stiffness,Severe weekness and depression,Emergency,Gastroenteritis / Pancreatitis
+Dog,Fever,Chronic eye inflamation,Poor Appetite,Lethargy,Neurologic abnormalities,Emergency,Distemper / Tick-borne Disease
+Dog,Fever,Difficulty breathing,Coughing,Eye and Skin change,Unable to exercise,Emergency,Severe Infection / Distemper
+Dog,Lesions in the nasal cavity,Lesions on nose,Nose Bleeds,Noisy Breathing,Lesions on nose,Emergency,Nasal Tumor / Fungal Infection
+Dog,Fever,Diarrhea,Poor Appetite,Weight loss,Vomitting,Emergency,Parvovirus / Infection
+Dog,Jaundice,PneumoniaÂ ,Lession on the skin,pain ,Vomitting,Emergency,Liver Disease
+Dog,Watering,No appetite,Vomiting,Lethargy,Dehydration,Emergency,Viral Infection / Gastroenteritis
+Dog,Straining,Diarrhea,Vomiting,Weight loss,Blindness,Emergency,Toxin Exposure / Neurological Disease
+Dog,Upset stomach,Diarrhea,Vomiting,Muscle pain,Muscle stiffness,Emergency,Poisoning / Infection
+Dog,Upset stomach,Diarrhea,Coughing,Weight loss,Anaemia,Emergency,Parasitic Infection (worms)
+Dog,seizures,loss of consciousness,drooling,stiff body,high fever,emergency,Epileptic seizure
+Dog,vomiting,blood in vomit,weakness,dehydration,shock,emergency,Severe gastritis
+Dog,bloody diarrhea,dehydration,lethargy,shock,collapse,emergency,Parvovirus infection
+Dog,difficulty breathing,gasping,cyanosis,open mouth breathing,severe distress,emergency,Respiratory failure
+Dog,collapse,weak pulse,collapse episodes,fainting,death risk,emergency,Cardiac arrest risk
+Dog,high fever,tremors,loss of appetite,rapid heart rate,dehydration,emergency,Severe infection
+Dog,unconsciousness,no response,slow breathing,no movement,no breathing response,emergency,Coma condition
+Dog,severe lethargy,weight loss,fever,loss of appetite,extreme weakness,emergency,Advanced illness
+Dog,continuous vomiting,abdominal pain,diarrhea,fatigue,dehydration,emergency,Severe gastroenteritis
+Dog,paralysis,unable to walk,dragging legs,no movement,complete paralysis,emergency,Spinal injury
+Dog,abdominal swelling,pain,swelling,tender abdomen,bloating,emergency,Bloat (GDV)
+Dog,rapid breathing,panting,restlessness,fast heart rate,collapse,emergency,Respiratory distress
+Dog,severe coughing,wheezing,nasal discharge,labored breathing,fever,emergency,Severe pneumonia
+Dog,blood in urine,frequent urination,blood spots,pain,kidney pain,emergency,Kidney disease
+Dog,pale gums,fatigue,pale tongue,lethargy,collapse,emergency,Severe anemia
+Dog,severe dehydration,sunken eyes,dry gums,weakness,shock,emergency,Critical dehydration
+Dog,sudden blindness,bumping into objects,confusion,disorientation,blindness,emergency,Neurological disorder
+Dog,head tilt,vomiting,nausea,lethargy,vomiting,emergency,Vestibular disease
+Dog,loss of coordination,stumbling,loss of balance,falling,collapse,emergency,Neurological damage
+Dog,severe pain,crying,restlessness,muscle stiffness,severe distress,emergency,Severe injury
+Dog,drooling,foam in mouth,difficulty swallowing,choking,death risk,emergency,Rabies suspicion
+Dog,inability to stand,falling,weakness,collapse,paralysis,emergency,Spinal paralysis
+Dog,black stool,dark stool,blood in stool,tarry stool,severe bleeding,emergency,Internal bleeding
+Dog,extreme weakness,low energy,depression,inactivity,collapse,emergency,Shock condition
+Dog,distended abdomen,pain,bloating,abdominal pain,distress,emergency,Gastric dilatation
+Dog,violent shaking,muscle twitching,jerking,spasms,seizures,emergency,Toxic poisoning
+Dog,refusal to eat,no appetite,depression,weakness,extreme weakness,emergency,Severe malnutrition
+Dog,continuous barking in pain,restlessness,whining,aggression,pain,emergency,Acute pain crisis
+Dog,eye swelling,red eyes,vision loss,eye discharge,vision loss,emergency,Eye infection severe
+Dog,severe itching,skin lesions,redness,scratching,infection,emergency,Skin infection severe
+Dog,high fever,chills,loss of appetite,rapid breathing,severe dehydration,emergency,Canine Distemper
+Dog,vomiting,blood in vomit,lethargy,shock,death risk,emergency,Hemorrhagic Gastroenteritis
+Dog,bloody stool,dehydration,shock,collapse,collapse,emergency,Intestinal Bleeding Disorder
+Dog,labored breathing,gasping,cyanosis,open mouth breathing,extreme distress,emergency,Acute Respiratory Syndrome
+Dog,collapse,weakness,fainting,unconsciousness,cardiac failure risk,emergency,Heart Failure
+Dog,tremors,muscle twitching,high temperature,fast heart rate,shock,emergency,Toxic Reaction
+Dog,seizures,loss of consciousness,no response,no movement,no breathing,emergency,Severe Epilepsy
+Dog,extreme lethargy,weight loss,fever,loss of appetite,extreme weakness,emergency,Chronic Illness
+Dog,abdominal pain,bloating,diarrhea,fatigue,dehydration,emergency,Gastric Ulcer
+Dog,paralysis,dragging legs,no movement,no movement,complete paralysis,emergency,Spinal Trauma
+Dog,rapid heartbeat,irregular pulse,restlessness,tender abdomen,death risk,emergency,Arrhythmia
+Dog,pale gums,fatigue,pale tongue,collapse,collapse,emergency,Severe Blood Loss
+Dog,severe cough,wheezing,nasal discharge,labored breathing,fever,emergency,Bronchitis Severe
+Dog,loss of appetite,vomiting,dehydration,weakness,organ failure,emergency,Pancreatitis Acute
+Dog,extreme weakness,low energy,depression,lethargy,collapse,emergency,Chronic Fatigue Disorder
+Dog,dehydration,sunken eyes,dry gums,collapse,shock,emergency,Severe Dehydration Syndrome
+Dog,sudden aggression,biting behavior,aggression,aggression,rabies signs,emergency,Rabies
+Dog,head tilt,vomiting,nausea,lethargy,vomiting,emergency,Inner Ear Infection
+Dog,loss of vision,bumping objects,confusion,falling,blindness,emergency,Optic Nerve Damage
+Dog,difficulty standing,pain,restlessness,muscle stiffness,distress,emergency,Orthopedic Injury
+Dog,drooling,foam mouth,difficulty swallowing,choking,death risk,emergency,Tetanus
+Dog,inability to walk,falling,weakness,collapse,paralysis,emergency,Spinal Cord Disease
+Dog,black vomit,blood in stool,dark stool,tarry stool,internal bleeding,emergency,Gastrointestinal Bleeding
+Dog,weak pulse,fatigue,depression,inactivity,collapse,emergency,Circulatory Shock
+Dog,distended stomach,pain,bloating,abdominal pain,distress,emergency,Stomach Torsion
+Dog,violent shaking,jerking,muscle stiffness,spasms,seizures,emergency,Neurotoxin Poisoning
+Dog,continuous crying,restlessness,whining,weakness,extreme weakness,emergency,Severe Pain Syndrome
+Dog,eye discharge,red eyes,vision loss,eye discharge,infection,emergency,Eye Infection
+Dog,severe itching,skin lesions,redness,scratching,skin damage,emergency,Dermatitis Severe
+Dog,persistent sneezing,runny nose,coughing,sneezing,fatigue,emergency,Allergic Rhinitis
+Dog,Strong cough,Runny nose,Sneezing,Lethargy,Loss of appettite,Mid,Kennel Cough
+Dog,mild cough,runny nose,Normal appetite,active,slight sneezing,mild,Mild cold / early respiratory infection
+Dog,occasional vomitting,normal behavior,eating less,no pain,slight lethargy,mild,Mild stomach upset
+Dog,mild itching,scratching,no hair loss,normal eating,active,mild,Mild skin allergy
+dog,soft stool,appetite,playful,no dehydration,slight discmofort,mild,Mild digestive issue
+dog,watery eyes,sneezing,normal activity,no fever,normal appetite,mild,Eye irritation / mild allergy
+Dog,mild cough,runny nose,normal activity,slight sneezing,active,mild,Mild cold
+Dog,itching,scratching,no wounds,no hair loss,normal eating,mild,Skin allergy
+Dog,soft stool,normal appetite,playful,no dehydration,slight discomfort,mild,Mild digestive issue
+Dog,watery eyes,blinking,normal behaviour,no swelling,eating well,mild,Eye irritation
+Dog,slight lethargy,eating less,no fever,active,no breathing issue,mild,Fatigue
+Dog,skin irritation,itching,red patches,dry skin,itching,mild,Skin allergy
+Dog,dry nose,warm ears,normal appetite,active,slight lethargy,mild,Dry nose condition
+Dog,frequent scratching,skin redness,dry patches,no bleeding,itching,mild,Mild skin allergy
+Dog,head shaking,scratching ears,no swelling,normal behavior,active,mild,Ear irritation
+Dog,ear redness,itching,no wounds,active,normal appetite,mild,Skin irritation
+Dog,tail wagging less,reduced activity,active,playful,active,mild,Low mood condition
+Dog,frequent yawning,tiredness,no fever,active,active,mild,Mild fatigue
+Dog,low barking,quiet behavior,normal eating,normal activity,active,mild,Low energy
+Dog,paw licking,itching,no wounds,normal activity,active,mild,Skin allergy
+Dog,lethargy,loss of appetite,sleeping more,reduced activity,low energy,mild,Fatigue condition
+Dog,mild cough,runny nose,no fever,active,active,mild,Mild cold
+Dog,soft stool,normal appetite,playful,no dehydration,no pain,mild,Mild digestive issue
+Dog,mild itching,scratching,no wounds,normal fur,active,mild,Skin allergy
+Dog,watery eyes,blinking,normal behaviour,no swelling,eating well,mild,Eye irritation
+Dog,sneezing,runny nose,active,normal appetite,no breathing issue,mild,Common cold
+Dog,ear scratching,head shaking,ear odor,scratching,ear discharge,mild,Ear infection
+Dog,skin redness,itching,red patches,dry skin,irritation,mild,Skin allergy
+Dog,hair loss,dull coat,itching,bald patches,hair thinning,mild,Hair loss condition
+Dog,mild cough,runny nose,sleeping more,reduced activity,active,mild,Mild Viral Infection
+Dog,soft stool,normal appetite,no fever,active,no pain,mild,Minor Digestive Upset
+Dog,itching,scratching,playful,no dehydration,active,mild,Flea Allergy
+Dog,watery eyes,blinking,no wounds,normal fur,eating well,mild,Eye Irritation Mild
+Dog,sneezing,runny nose,normal behaviour,no swelling,no breathing issue,mild,Seasonal Cold
+Dog,ear discharge,head shaking,active,normal appetite,ear infection,mild,Otitis Externa
+Dog,skin redness,itching,ear odor,scratching,irritation,mild,Skin Allergy Mild
+Dog,hair thinning,dry skin,red patches,dry patches,hair loss,mild,Coat Damage
+Dog,loss of appetite,weakness,itching,bald spots,low energy,mild,Loss of Appetite Condition
+Dog,Fever,Diarrhea,Coughing,Tiredness,Pains,Moderate,Canine Distemper
+Dog,Fever,Difficulty breathing,Coughing,Lethargy,Sneezing,Moderate,Respiratory Infection
+Dog,Fever,Diarrhea,Coughing,Lethargy,Blue Eye,Moderate,Infectious Canine Hepatitis (“Blue Eye”)
+Dog,Swelling on leg,Painfull,Nasal Discharge,Broken Bones,Nasal Discharge,Moderate,Trauma / Injury / Bone Infection
+Dog,Fever,Loss of  appetite,Reduce Energy,Lameness,Swelling of joints,Moderate,Arthritis / Tick Fever
+Dog,Fever,Swelling of face or leg,Poor Appetite,Depression,Pains,Moderate,Abscess / Infection / Allergy
+Dog,Diarrhea with muscus,Tensemus,Watery Stool,Flatulence,Pains,Moderate,Intestinal Parasites / Infection
+Dog,Fever,Inflammed eye,Coughing,Depression,Limping,Moderate,Distemper / Systemic Infection
+Dog,Fever,Loss of  appetite,Coughing,Lethargy,Joint Pain,Moderate,Tick Fever
+Dog,Hair loss,Dandruff,Darkened skin,Crusting of the skin,Ulcerated skin,Moderate,Skin Infection
+Dog,Greenish-yellow nasal discharge,Lack of pigmentation,Sneezing,Lethargy,Pain on face,Moderate,Sinus Infection / Respiratory Infection
+Dog,Poor coat apperence ,Diarrhea,Vomiting,Weight loss,Dehydration,Moderate,Malnutrition / Chronic GI Disease
+Dog,Allergic Reaction,Poor appetite,Coughing,Weight loss,Distended chest,Moderate,Allergy / Asthma
+Dog,Fever,Anoxeria,Weight loss,Lethargy,Pain,Moderate,Chronic Infection / Cancer
+Dog,Limping,Willnot run to jump,Swelling ,Week legs,Pain on leg,Moderate,Injury / Arthritis
+Dog,loss of appetite,lethargy,reduced energy,sleeping more,no vomiting,moderate,Early infection
+Dog,coughing,sneezing,nasal discharge,eye discharge,mild fever,moderate,Respiratory infection
+Dog,diarrhea,vomiting,loss of appetite,mild dehydration,fatigue,moderate,Gastroenteritis
+Dog,limping,pain while walking,stiffness,difficulty jumping,reduced activity,moderate,Joint pain
+Dog,heavy panting,fast breathing,restlessness,mild discomfort,fatigue,moderate,Heat stress
+Dog,drooling,nausea,low energy,resting more,no vomiting,moderate,Mild gastric issue
+Dog,persistent cough,fatigue,coughing,sneezing,fatigue,moderate,Respiratory infection
+Dog,fever,loss of appetite,fatigue,vomiting,moderate fever,moderate,Viral fever
+Dog,diarrhea,vomiting,dehydration,fatigue,moderate dehydration,moderate,Digestive infection
+Dog,limping,pain,swelling,joint swelling,pain,moderate,Joint inflammation
+Dog,vomiting,weakness,loss of appetite,nausea,fatigue,moderate,Gastro issue
+Dog,loss of appetite,low energy,reduced appetite,fatigue,low energy,moderate,Appetite loss
+Dog,joint pain,stiffness,difficulty moving,reduced movement,pain,moderate,Arthritis
+Dog,nasal discharge,eye discharge,sneezing,nasal discharge,mild infection,moderate,Mild infection
+Dog,difficulty walking,limping,stiff legs,difficulty standing,weakness,moderate,Mobility issue
+Dog,weight loss,fatigue,lethargy,weakness,fatigue,moderate,Weight loss condition
+Dog,swollen joints,pain,warm joints,pain,swelling,moderate,Joint pain
+Dog,fever,loss of appetite,fatigue,vomiting,moderate fever,moderate,Flu
+Dog,vomiting,fatigue,dehydration,fatigue,moderate dehydration,moderate,Food Poisoning
+Dog,diarrhea,vomiting,weakness,weakness,pain,moderate,Bacterial Infection
+Dog,limping,pain,joint swelling,swelling,fatigue,moderate,Ligament Injury
+Dog,lethargy,low energy,loss of appetite,nausea,low energy,moderate,Digestive Disorder
+Dog,joint stiffness,pain,reduced appetite,fatigue,pain,moderate,Early Arthritis
+Dog,nasal discharge,eye discharge,stiffness,reduced movement,infection,moderate,Mild Infection
+Dog,difficulty walking,limping,sneezing,nasal discharge,weakness,moderate,Mobility Disorder
+Dog,weight loss,fatigue,weak legs,difficulty standing,fatigue,moderate,Nutritional Deficiency
+Dog,swollen paw,pain,lethargy,weakness,swelling,moderate,Joint Swelling Condition
+Dog,stiffness,reduced movement,warm joints,pain,limping,moderate,Early Arthritis
+Dogs,stop eating,stop drinking,change their normal behaviour,Lameness,Pains,Emergency,Severe Illness
+Hamster,Smell,Diarrhea,loss of appetite,Excess sleeping,Folded Ears,Emergency,Wet Tail Disease
+Hamster,Fever,Diarrhea,Vomiting,Dehydration,Pain,Emergency,Wet Tail Disease
+Hamster,Poor condition,Enlarged lymph nodes,Diarrhea,Weight loss,Pain,Emergency,Tumor / Infection
+Hamster,Fever,Chills,Coughing,Progressive weakness,Joint Pain,Emergency,Respiratory Infection/ Viral Infection
+Hamster,Heavy infection,Diarrhea,Vitamin and minerals defiency,Weight loss,Pain,Emergency,Severe Malnutrition
+Hamster,Loss of activity,Rough coat,loss of appetite,Weight loss,Eventually death,Moderate,skin infection
+Hamster,Bald patches,Hair loss,Crusty,Flaky,Red lesion from bald patches,Moderate,skin infection
+Horse,Fever,Chills,Severe colic,Weakness,Anorexia,Emergency,Colic
+Horse,Fever,Body stiffness,Lethargy,Severe inflammation,Pain,Emergency,Tetanus
+Horse,Sudden death,Trouble walking,Paralysis,Depression,Convulsion,Emergency,Neurological disease
+Horse,Fever,Abortion,Kidney failure,Inflammation of eye,Eye redness,Emergency,Leptospirosis
+Horse,Small red bumps,PneumoniaÂ ,Septic Arthritis,Skin infection,Pain,Emergency,Bacterial Infection
+Horse,Fever,Ataxia,Aggressiveness,Depression,Obscure Lameness,Emergency,Equine Encephalitis
+Horse,Fever,Diarrhea,loss of appetite,Colic,Weakness,Emergency,colic
+Horse,Fever,Depression,loss of appetite,Stumbling,Ataxia,Emergency,Neurological Disorder
+Horse,Ring shaped Lesion,Round patches,Dry skin,Size of lesions vary,Pain,Mild,Ringworm
+Horse,Sickness,Diarrhea,Weight loss,Nausea,Dehydration,Moderate,GI infection
+mammal,swollen,red-colored ,hot udder,watery milk,Abnormal milk,Emergency,Mastitis
+Rabbit,Fever,Diarrhea,Vomiting,Blood from mouth,Shock,Emergency,Enteritis / GI infection
+Rabbit,Loss of appetite,Swelling,Nasal Discharge,Blindness,Lethargy,Emergency,Severe infection
+Rabbit,Rhinitis,PneumoniaÂ ,abscessess,Torticollis,Septicemia,Emergency,Pasteurellosis
+Rabbit,Immediate death,Difficulty in breathing,Blue colored lip,Bloody discharge,Neurologic abnormalities,Emergency,Poisoning
+Rabbit,Fever,Pox lession on skin,Skin reashes,Nasal discharge,Mortality varies,Emergency,Myxomatosis
+Rabbit,Watering Diarrhea,Depression,Emaciation,Ruffled Coat,Lethargy,Emergency,Severe GI disease
+Rabbit,Most often none,Sneezing,Nasal Discharge,Dyspnea,Pain,Moderate,Respiratory Infection (Snuffles)
+Rabbit,Discomfort,Diarrhea,Dry or dull hair,Grinding teeth,Pain,Moderate,Pain / GI stasis
+Rabbit,Fever,Diarrhea,Enteritis,Weight loss,Stomach  cramps,Moderate,Coccidiosis
+Rabbit,Red on affected area,Horny growth,Wart-like growth,Red skin,Lesions on ear,Moderate,Papillomatosis
+Rabbit,Fever,Chills,Skin ulcer,Exhaustion,Swollen and painfull,Moderate,Bacterial infection
+Sheep,Swollen Belly,Dullness,Discharge,Urination,Lying down,Emergency,Severe Neurological Disease
+Turtle,Bubbles in the mouth,Wheezing,loss of appetite,Lethargy,Nasal Discharge,Emergency,Respiratory infection
+Turtle,Changes in outer layer skin,Swelling of eye,loss of appetite,Lethargy,Respiratory infection,Emergency,Respiratory infection
+turtle,eating sloghtly less,active,normal shell,no discharge,no swelling,mild,Mild appetite fluctuation
+turtle,slow movement,normal appetite,no injury,no swelling,resting more,mild,Low temperature / mild inactivity
+Turtle,slow movement,resting more,normal appetite,no injury,resting more,mild,Low temperature effect
+Turtle,reduced appetite,normal activity,active,no swelling,normal shell,mild,Appetite fluctuation
+Turtle,mild shell dullness,dry patches,shell discoloration,soft shell,no discharge,mild,Shell condition issue
+Turtle,soft shell,slow movement,no swelling,resting more,no swelling,mild,Shell weakness
+Turtle,uneven shell color,lethargy,no injury,active,normal appetite,mild,Shell health issue
+Turtle,reduced basking,low appetite,normal shell,no discharge,normal appetite,mild,Low temperature issue
+Turtle,shell cracks,slow response,no discharge,resting more,no swelling,mild,Shell damage
+Turtle,shell softness,lethargy,normal shell,no discharge,normal appetite,mild,Shell softness issue
+Turtle,shell peeling,loss of appetite,no cracks,resting more,normal shell,mild,Shell peeling issue
+Turtle,burrowing less,slow movement,no swelling,active,normal appetite,mild,Low activity
+Turtle,Red Tinge,Slim over the shell,Bad smell,Easily damage shell,Flaking of the Scutes,Moderate,Shell rot
+Turtle,Passing of undigested food,Diarrhea,Vomiting,Gas or bloating,Dehydration,Moderate,Digestive issue
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,allergy
+,,,,,,,GI upset
+,,,,,,,eye irritation
+,,,,,,,cold
+,,,,,,,hairball issue
+,,,,,,,skin irritation
+,,,,,,,mild GI upset
+,,,,,,,eye irritation
+,,,,,,,molting
+,,,,,,,mild cold
+,,,,,,,mild fatigue
+,,,,,,,eye irritation
+,,,,,,,mild stress
+,,,,,,,mild fatigue
