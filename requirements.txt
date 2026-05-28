@@ -2,36 +2,11 @@ flask
 flask-cors
 flask-jwt-extended
 python-dotenv
-
+pymongo
+dnspython
 numpy
 pandas
 scikit-learn
 catboost
-
-pymongo
-dnspython
-
-joblib
-pickle-mixin
-
-
-PROJECT STRUCTURE:
-PawCare/
-│
-├── backend/
-│   ├── app.py
-│   ├── mongo_config.py
-│   ├── routes/
-│   ├── services/
-│   ├── ml/
-│   ├── diet/
-│
-├── frontend/
-│   ├── html pages
-│   ├── css/
-│   ├── js/
-│   ├── images/
-│
-├── dataset/
-├── README.md
-└── requirements.txt
+bcrypt
+gunicorn
